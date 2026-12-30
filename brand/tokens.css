@@ -1,0 +1,14 @@
+:root{
+  --zhi-paper:#F6F1E7;
+  --zhi-moss:#3E5C2D;
+  --zhi-ink:#202020;
+  --zhi-red:#DC1E1E;
+  --zhi-sand:#DFCDAE;
+  --zhi-muted:#70695E;
+  --zhi-serif:"Songti SC","SimSun",serif;
+  --zhi-sans:"PingFang SC","Microsoft YaHei",sans-serif;
+  --zhi-watermark-size:96px;
+  --zhi-watermark-top:40px;
+  --zhi-watermark-right:48px;
+  --zhi-watermark-opacity:.9;
+}
